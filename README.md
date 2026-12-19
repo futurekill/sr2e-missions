@@ -1,6 +1,6 @@
 # Shadowrun 2E: Missions
 
-A Foundry VTT V13 module bringing *Missions* (FASA 7325) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). Adventures as GM journals, NPC stat blocks and scenes, built to fill the downtime gaps in the **Double Exposure** campaign (Seattle, 2055).
+A Foundry VTT module bringing *Missions* (FASA 7325) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). Adventures as GM journals, NPC stat blocks and scenes, built to fill the downtime gaps in the **Double Exposure** campaign (Seattle, 2055).
 
 ## Contents
 
@@ -16,7 +16,7 @@ A Foundry VTT V13 module bringing *Missions* (FASA 7325) to the [Shadowrun 2nd E
 
 ## Requirements
 
-- Foundry VTT V13
+- Foundry VTT V13 or V14
 - The `sr2e` system, version 0.9.0 or later
 
 ## Installation

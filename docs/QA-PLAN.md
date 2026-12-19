@@ -19,3 +19,6 @@ enabled.
 
 ## Reaction (0.4.2)
 - [ ] Drag Lindy in: Reaction 10, 3D6 Initiative. Every cast member's ⌊(Q + I) ÷ 2⌋ + reaction.mod equals its printed Reaction.
+
+## Foundry v14
+- [x] On 14.369 every pack opens with no invalid entry (2026-12-19). Repeat on each new v14 build the table moves to.
